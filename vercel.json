@@ -1,0 +1,4 @@
+{
+  "cleanUrls": false,
+  "rewrites": [{ "source": "/u/:path*", "destination": "/undangan.html" }]
+}

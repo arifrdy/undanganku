@@ -1,0 +1,2 @@
+/* Satu-satunya pengaturan frontend: alamat Web App Google Apps Script (berakhiran /exec). */
+window.APP_CONFIG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbwNd1740yHQHoy99O0pdS5ovNu9Wbw9611_-tIsirT9dSQI5tzGTo1118J_zSuskh57/exec' };
